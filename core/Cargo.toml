@@ -1,0 +1,64 @@
+[package]
+name = "universal-core"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[dependencies]
+age = "0.13"
+allsorts = "0.17"
+base64 = "0.22"
+calamine = { version = "0.41", features = ["chrono"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std", "serde"] }
+clipboard-win = "5"
+color_quant = "1.1"
+ebur128 = "0.1"
+ed25519-dalek = "3"
+fast_image_resize = { version = "6", features = ["image"] }
+flate2 = "1"
+fontdb = "0.24"
+getrandom = "0.4"
+gif = "0.14"
+hayro = "0.10"
+hmac = "0.13"
+image = { version = "0.25", default-features = false, features = ["avif", "bmp", "gif", "ico", "jpeg", "png", "tiff", "webp"] }
+infer = "0.22"
+kamadak-exif = "0.6"
+krilla = { version = "0.8", default-features = false, features = ["raster-images", "simple-text"] }
+lofty = "0.26"
+lopdf = { version = "0.48", default-features = false }
+minisign = "0.11"
+moxcms = "0.8"
+nnnoiseless = { version = "0.5", default-features = false }
+ogg = "0.9"
+oxipng = { version = "10", default-features = false }
+percent-encoding = "2"
+regex = "1"
+rusqlite = { version = "0.44", default-features = false, features = ["bundled"] }
+rust_xlsxwriter = "0.107"
+rxing = { version = "0.9", default-features = false, features = ["decoders", "encoders", "encoding_rs", "multi_barcode_readers", "oned", "qrcode", "datamatrix", "aztec", "pdf417"] }
+semver = { version = "1", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sevenz-rust2 = { version = "0.30", default-features = false, features = ["aes256", "bzip2", "compress", "deflate", "nt-time", "ppmd", "zstd"] }
+sha1 = "0.11"
+sha2 = "0.11"
+symphonia = { version = "0.6", default-features = false, features = ["aac", "adpcm", "aiff", "alac", "flac", "isomp4", "mp3", "ogg", "pcm", "vorbis", "wav"] }
+tar = "0.4"
+tempfile = "3"
+thiserror = "2"
+trash = "5"
+ttf-parser = "0.25"
+ttf2woff2 = { version = "0.14", default-features = false }
+unicode_names2 = "3"
+unsafe-libopus = "0.2"
+ureq = { version = "3", default-features = false, features = ["native-tls", "platform-verifier"] }
+url = "2"
+vorbis_rs = { version = "0.5", default-features = false }
+walkdir = "2"
+webp = { version = "0.3", default-features = false }
+windows = { version = "0.62", features = ["Win32_Foundation", "Win32_Globalization", "Win32_Graphics_Dwm", "Win32_Graphics_Gdi", "Win32_Graphics_Imaging", "Win32_Media_MediaFoundation", "Win32_System_Com_StructuredStorage", "Win32_System_Variant", "Win32_Storage_FileSystem", "Win32_Storage_Xps", "Win32_UI_WindowsAndMessaging", "Win32_System_Com", "Win32_System_JobObjects", "Win32_Security", "Win32_System_Threading"] }
+windows-registry = "0.101.0"
+zip = { version = "9", default-features = false, features = ["aes-crypto", "bzip2", "chrono", "deflate", "deflate64", "zstd"] }
+zstd = "0.14"

@@ -1,0 +1,10 @@
+{
+  "identifier": "overlays",
+  "windows": ["select", "recording", "pixel-ruler", "magnifier", "reading-ruler", "pin-*"],
+  "permissions": [
+    "core:event:allow-listen",
+    "core:event:allow-unlisten",
+    "core:window:allow-start-dragging",
+    "core:window:allow-start-resize-dragging"
+  ]
+}

@@ -1,0 +1,5 @@
+!macro NSIS_HOOK_POSTUNINSTALL
+  ${If} $UpdateMode <> 1
+    DeleteRegKey HKCU "Software\Classes\*\shell\UNIVERSAL"
+  ${EndIf}
+!macroend

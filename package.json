@@ -1,0 +1,51 @@
+{
+  "name": "universal",
+  "private": true,
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/papaparse": "^5.5.3",
+    "@types/turndown": "^5.0.6",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-solid": "^2.11.17"
+  },
+  "dependencies": {
+    "@cfworker/json-schema": "^4.2.0",
+    "@scure/bip39": "^2.5.0",
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/plugin-dialog": "^2.9.0",
+    "@zxcvbn-ts/core": "^3.0.4",
+    "@zxcvbn-ts/language-common": "^3.0.4",
+    "@zxcvbn-ts/language-en": "^3.0.2",
+    "croner": "^11.2.1",
+    "cronstrue": "^3.71.0",
+    "decimal.js": "^10.6.0",
+    "diff": "^10.0.1",
+    "dompurify": "^3.5.2",
+    "fast-xml-parser": "^5.12.2",
+    "fflate": "^0.8.4",
+    "json-p3": "^3.1.0",
+    "lucide-solid": "^1.96.0",
+    "marked": "^18.4.5",
+    "papaparse": "^5.7.2",
+    "parse5": "^8.1.1",
+    "prettier": "^3.10.3",
+    "smol-toml": "^1.9.1",
+    "solid-js": "^1.9.21",
+    "sql-formatter": "^15.10.1",
+    "terser": "^5.51.4",
+    "turndown": "^7.2.5",
+    "yaml": "^2.9.1"
+  },
+  "overrides": {
+    "parse5": "$parse5"
+  }
+}
