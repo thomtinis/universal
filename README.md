@@ -7,14 +7,20 @@
 ![Built with Tauri 2, Rust and SolidJS](https://img.shields.io/badge/built%20with-Tauri%202%20%7C%20Rust%20%7C%20SolidJS-3457d5)
 ![Status: in development](https://img.shields.io/badge/status-in%20development-946200)
 
-[Tools](#tools) · [Automation](#automation) · [Privacy](#privacy) · [Build it](#build-it-yourself) · [Licence](#licence)
+[Download](#download) · [Tools](#tools) · [Automation](#automation) · [Privacy](#privacy) · [Build it](#build-it-yourself) · [Licence](#licence)
 
 </div>
 
 UNIVERSAL replaces a drawer full of small programs and upload websites with one calm desktop app. It converts, edits, sorts and protects your files directly on your computer.
 
+## Download
+
+**[Download the installer for Windows 11](https://github.com/thomtinis/universal/releases/latest)**
+
+Open the `.exe` file and follow the steps. It installs for your user only and needs no administrator rights. This is an early version, so some things are still missing.
+
 > [!NOTE]
-> UNIVERSAL is still in development and has no finished release yet. You can [build it yourself](#build-it-yourself) today.
+> The installer is not signed yet. Windows may show "Windows protected your PC". Then choose **More info** and **Run anyway**. The release page shows a SHA-256 checksum, so you can check your download first.
 
 <table>
 <tr>
@@ -97,7 +103,7 @@ npm ci
 npx tauri build
 ```
 
-The installer is then in `target\release\bundle\nsis`. It installs for the current user and needs no administrator rights.
+The installer is then in `target\release\bundle\nsis`.
 
 | Folder | Contents |
 |---|---|
@@ -107,4 +113,4 @@ The installer is then in `target\release\bundle\nsis`. It installs for the curre
 
 ## Licence
 
-UNIVERSAL is open source under the [MIT licence](LICENSE). You may use, change and share it, also commercially. The libraries it uses have their own open-source licences.
+UNIVERSAL is open source under the [MIT licence](LICENSE). You may use, change and share it, also commercially. The libraries it uses have their own open-source licences, listed in `THIRD-PARTY-LICENSES.txt` on the [release page](https://github.com/thomtinis/universal/releases/latest).
